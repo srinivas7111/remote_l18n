@@ -1,0 +1,28 @@
+{
+      "@@locale": "en",
+
+      // Simple text strings
+      "title": "Welcome to Our App",
+      "@title": {"description": "Main title text"},
+
+      "subtitle": "Experience the future today",
+      "@subtitle": {"description": "Subtitle text"},
+
+      // Paragraph content
+      "welcomeParagraph":
+          "Thank you for downloading our application. We are excited to have you as part of our community. This app will help you stay connected, productive, and informed throughout your day.",
+      "@welcomeParagraph": {"description": "Welcome paragraph on home screen"},
+
+      "featuresParagraph":
+          "Our app includes many powerful features designed to enhance your experience. You can customize your dashboard, receive real-time notifications, sync across all your devices, and access premium content with your subscription.",
+      "@featuresParagraph": {"description": "Features description paragraph"},
+
+      "aboutParagraph":
+          "Founded in 2024, our company is dedicated to creating innovative mobile solutions that make life easier. Our team of experienced developers and designers work tirelessly to bring you the best possible user experience.",
+      "@aboutParagraph": {"description": "About company paragraph"},
+
+      // Simple labels
+      "getStartedButton": "Get Started",
+      "learnMoreButton": "Learn More",
+      "aboutButton": "About Us"
+    }
